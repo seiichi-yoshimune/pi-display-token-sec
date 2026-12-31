@@ -1,0 +1,24 @@
+{
+  "name": "pi-display-token-sec",
+  "version": "0.1.0",
+  "description": "Pi footer extension showing output tokens per second and compacting long model names.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "footer",
+    "tokens-per-second"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/display-token-sec/index.ts"
+    ]
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/lib.test.ts"
+  }
+}
