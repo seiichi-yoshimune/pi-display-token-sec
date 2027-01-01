@@ -4,10 +4,17 @@
   "description": "Pi extension showing output tokens per second and compacting long model names.",
   "type": "module",
   "license": "Apache-2.0",
+  "homepage": "https://github.com/seiichi-yoshimune/pi-display-token-sec",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/seiichi-yoshimune/pi-display-token-sec.git"
+	},
+	"bugs": {
+		"url": "https://github.com/seiichi-yoshimune/pi-display-token-sec/issues"
+	},
   "keywords": [
     "pi-package",
-    "pi-extension",
-    "footer",
+    "pi",
     "tokens-per-second"
   ],
   "pi": {
