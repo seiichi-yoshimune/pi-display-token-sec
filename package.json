@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Pi extension showing output tokens per second and compacting long model names.",
   "type": "module",
-  "license": "Apache",
+  "license": "Apache-2.0",
   "keywords": [
     "pi-package",
     "pi-extension",
